@@ -1,4 +1,4 @@
-# ⚛️ SCI-LAB — Interactive Scientific Workstation & Simulation Engine
+﻿[![CI](https://github.com/Deeraj1606/science-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/Deeraj1606/science-simulator/actions) [![License](https://img.shields.io/github/license/Deeraj1606/=flat)](https://github.com/Deeraj1606/science-simulator/blob/main/LICENSE) [![Stars](https://img.shields.io/github/stars/Deeraj1606/=flat)](https://github.com/Deeraj1606/science-simulator/stargazers)\n\n# âš›ï¸ SCI-LAB â€” Interactive Scientific Workstation & Simulation Engine
 
 > **"Calculate. Simulate. Understand."**  
 > An advanced, browser-native scientific computing and interactive simulation laboratory designed for physics, chemistry, mathematics, and engineering education.
@@ -12,19 +12,19 @@
 
 ---
 
-## 📌 Executive Summary
+## ðŸ“Œ Executive Summary
 
 **SCI-LAB** is an all-in-one, high-performance web workstation that bridges theoretical science and dynamic visual experimentation. Built with modern web standards (**React 19, TypeScript, and Vite**), it eliminates the friction of complex external desktop software by delivering client-side, zero-latency computational modules directly in the browser:
 
-- 🏎️ **Live Physics Simulation**: Real-time 1D kinematics animator, 2D ballistic projectile trajectory tracker, Newton's 2nd Law with Free-Body Diagrams (FBD), and mechanical work/energy breakdown.
-- 🧪 **Interactive Chemistry Laboratory**: Complete IUPAC 18-column Periodic Table (118 elements), dynamic Bohr atomic orbital model, chemical formula parser with stoichiometric molar mass breakdown, and an automated chemical equation balancer.
-- 📐 **Mathematics & Linear Algebra Workspace**: Step-by-step linear & quadratic solvers (with complex roots), $2 \times 2$ and $3 \times 3$ matrix operations (multiplication, inverse, determinant, rank, transpose), and comprehensive descriptive statistics.
-- 📈 **Parametric Graphing Studio**: Real-time 2D Cartesian graphing engine on HTML5 Canvas featuring dynamic parameter manipulation sliders ($a, b, c$), coordinate tracking, and mathematical presets.
-- 🧮 **Scientific Calculator & Unit Converter**: 14-digit precision expression evaluator with degree/radian modes, 10 physical dimensions (40+ units), and an indexed CODATA fundamental physical constants registry.
+- ðŸŽï¸ **Live Physics Simulation**: Real-time 1D kinematics animator, 2D ballistic projectile trajectory tracker, Newton's 2nd Law with Free-Body Diagrams (FBD), and mechanical work/energy breakdown.
+- ðŸ§ª **Interactive Chemistry Laboratory**: Complete IUPAC 18-column Periodic Table (118 elements), dynamic Bohr atomic orbital model, chemical formula parser with stoichiometric molar mass breakdown, and an automated chemical equation balancer.
+- ðŸ“ **Mathematics & Linear Algebra Workspace**: Step-by-step linear & quadratic solvers (with complex roots), $2 \times 2$ and $3 \times 3$ matrix operations (multiplication, inverse, determinant, rank, transpose), and comprehensive descriptive statistics.
+- ðŸ“ˆ **Parametric Graphing Studio**: Real-time 2D Cartesian graphing engine on HTML5 Canvas featuring dynamic parameter manipulation sliders ($a, b, c$), coordinate tracking, and mathematical presets.
+- ðŸ§® **Scientific Calculator & Unit Converter**: 14-digit precision expression evaluator with degree/radian modes, 10 physical dimensions (40+ units), and an indexed CODATA fundamental physical constants registry.
 
 ---
 
-## 🎯 Target Audience & Educational Value
+## ðŸŽ¯ Target Audience & Educational Value
 
 | User Group | Practical Use Case |
 | :--- | :--- |
@@ -35,7 +35,7 @@
 
 ---
 
-## 🏛️ System Architecture
+## ðŸ›ï¸ System Architecture
 
 SCI-LAB follows a modular, decoupled architecture where independent numerical engines compute mathematical models, while reactive UI components handle rendering and interactive visualization.
 
@@ -80,9 +80,9 @@ graph TD
 
 ---
 
-## 🔬 In-Depth Module Breakdown
+## ðŸ”¬ In-Depth Module Breakdown
 
-### 1. ⚛️ Physics Laboratory (`PhysicsPage.tsx` & `physics.ts`)
+### 1. âš›ï¸ Physics Laboratory (`PhysicsPage.tsx` & `physics.ts`)
 
 The Physics Lab features 4 distinct interactive sub-laboratories powered by `requestAnimationFrame` for 60 FPS physical simulations:
 
@@ -126,7 +126,7 @@ The Physics Lab features 4 distinct interactive sub-laboratories powered by `req
 
 ---
 
-### 2. 🧪 Chemistry Laboratory (`ChemistryPage.tsx` & `chemistry.ts`)
+### 2. ðŸ§ª Chemistry Laboratory (`ChemistryPage.tsx` & `chemistry.ts`)
 
 #### A. Interactive 18-Column IUPAC Periodic Table
 - **118 Elements**: Full database of all known elements from Hydrogen ($Z=1$) to Oganesson ($Z=118$).
@@ -151,7 +151,7 @@ The Physics Lab features 4 distinct interactive sub-laboratories powered by `req
 
 ---
 
-### 3. 📐 Mathematics Workspace (`MathematicsPage.tsx` & `mathematics.ts`)
+### 3. ðŸ“ Mathematics Workspace (`MathematicsPage.tsx` & `mathematics.ts`)
 
 #### A. Multi-Type Algebraic Equation Solvers
 1. **Linear Equations ($ax + b = c$)**: Step-by-step isolation of $x$, with automatic detection of infinite solutions (identities) and no-solution contradictions.
@@ -184,7 +184,7 @@ The Physics Lab features 4 distinct interactive sub-laboratories powered by `req
 
 ---
 
-### 4. 📈 Parametric Graphing Studio (`GraphingPage.tsx`)
+### 4. ðŸ“ˆ Parametric Graphing Studio (`GraphingPage.tsx`)
 
 A standalone 2D Cartesian graphing studio rendered on HTML5 Canvas:
 - **Interactive Parameter Sliders**: Real-time evaluation of $a, b, c$ parameters.
@@ -203,7 +203,7 @@ A standalone 2D Cartesian graphing studio rendered on HTML5 Canvas:
 
 ---
 
-### 5. 🧮 Scientific Calculator (`CalculatorPage.tsx` & `calculator.ts`)
+### 5. ðŸ§® Scientific Calculator (`CalculatorPage.tsx` & `calculator.ts`)
 
 - **Safe Parser**: Powered by `math.js` without unsafe JavaScript `eval()`.
 - **Trigonometry**: Sine, Cosine, Tangent, and their inverse functions ($\arcsin, \arccos, \arctan$) with instant toggle between **Degree (`DEG`)** and **Radian (`RAD`)** modes.
@@ -212,7 +212,7 @@ A standalone 2D Cartesian graphing studio rendered on HTML5 Canvas:
 
 ---
 
-### 6. 🔄 Unit Converter & CODATA Constants (`UnitsPage.tsx`, `ConstantsPage.tsx`, `units.ts`)
+### 6. ðŸ”„ Unit Converter & CODATA Constants (`UnitsPage.tsx`, `ConstantsPage.tsx`, `units.ts`)
 
 #### Unit Converter
 Covers **10 fundamental physical dimensions** with exact dimensional transformation factors:
@@ -234,54 +234,54 @@ Covers **10 fundamental physical dimensions** with exact dimensional transformat
 
 ---
 
-## 🎨 UI & UX Design System
+## ðŸŽ¨ UI & UX Design System
 
 SCI-LAB features a custom-designed, dark-mode **glassmorphism aesthetic**:
 - **Palette**: Deep plum obsidian background (`#100b10`), elevated translucent cards (`rgba(34, 25, 34, 0.7)`), and subtle border glow effects.
 - **Typography**: `Inter` for clean, readable UI typography; `JetBrains Mono` for scientific equations, numbers, and tabular data.
 - **Dedicated Phone & Tablet Architecture**:
-  - 📱 **Mobile Phone (< 768px)**: Native app experience featuring a fixed glassmorphic **Bottom Quick Navigation Bar**, smooth off-canvas navigation drawer, 1-column vertically stacked layouts, horizontal swipe indicator for the 118-element periodic table, touch scrubbing on canvas graphs, and minimum 44px touch targets with iOS zoom prevention.
-  - 💻 **Tablet (769px to 1024px / 1180px)**: Intelligent 2-column balanced layouts, auto-collapsing icon rail navigation for maximum workspace, 2-column element specimen dossier cards, and expansive simulation canvases.
+  - ðŸ“± **Mobile Phone (< 768px)**: Native app experience featuring a fixed glassmorphic **Bottom Quick Navigation Bar**, smooth off-canvas navigation drawer, 1-column vertically stacked layouts, horizontal swipe indicator for the 118-element periodic table, touch scrubbing on canvas graphs, and minimum 44px touch targets with iOS zoom prevention.
+  - ðŸ’» **Tablet (769px to 1024px / 1180px)**: Intelligent 2-column balanced layouts, auto-collapsing icon rail navigation for maximum workspace, 2-column element specimen dossier cards, and expansive simulation canvases.
 - **Visual Feedback**: Real-time search palette (`Ctrl+K` ready), animated hover micro-interactions, mobile drawer navigation, and accessible semantic markup.
 
 ---
 
-## 📂 Project Directory Structure
+## ðŸ“‚ Project Directory Structure
 
 ```text
 d:/SCI sim/
-├── index.html                 # HTML5 entry point & Google Fonts loader
-├── package.json               # Dependencies & project scripts
-├── tsconfig.json              # TypeScript compilation configuration
-├── vite.config.ts             # Vite configuration with React plugin
-├── public/                    # Static public assets (favicon.svg)
-└── src/
-    ├── main.tsx               # React root initialization
-    ├── App.tsx                # Master layout, navigation & global search palette
-    ├── index.css              # Full design system tokens & glassmorphic styles
-    ├── components/
-    │   ├── SciLogo.tsx        # High-resolution vector brand mark with atom motif
-    │   └── BohrAtom.tsx       # Dynamic SVG Bohr orbital electron model
-    ├── engines/
-    │   ├── calculator.ts      # Math.js wrapper, deg/rad scope & expression handler
-    │   ├── chemistry.ts       # 118 elements data, formula parser & equation balancer
-    │   ├── mathematics.ts     # Linear/quadratic/system solvers, matrices & stats
-    │   ├── physics.ts         # Kinematics, ballistic trajectories, forces & energy
-    │   └── units.ts           # 10 dimensional conversion factors & CODATA constants
-    └── pages/
-        ├── Dashboard.tsx      # Welcome hero, module cards & quick constant pills
-        ├── CalculatorPage.tsx # Scientific calculator with keypad & history
-        ├── PhysicsPage.tsx    # Kinematics track, projectile arc, FBD & energy tabs
-        ├── ChemistryPage.tsx  # Periodic table, Bohr atom, molar mass & balancer
-        ├── MathematicsPage.tsx# Algebra solvers, matrix operations & statistics
-        ├── GraphingPage.tsx   # 2D Canvas parametric graphing studio
-        ├── UnitsPage.tsx      # Multi-dimensional unit converter
-        └── ConstantsPage.tsx  # Filterable CODATA constants table with copy button
+â”œâ”€â”€ index.html                 # HTML5 entry point & Google Fonts loader
+â”œâ”€â”€ package.json               # Dependencies & project scripts
+â”œâ”€â”€ tsconfig.json              # TypeScript compilation configuration
+â”œâ”€â”€ vite.config.ts             # Vite configuration with React plugin
+â”œâ”€â”€ public/                    # Static public assets (favicon.svg)
+â””â”€â”€ src/
+    â”œâ”€â”€ main.tsx               # React root initialization
+    â”œâ”€â”€ App.tsx                # Master layout, navigation & global search palette
+    â”œâ”€â”€ index.css              # Full design system tokens & glassmorphic styles
+    â”œâ”€â”€ components/
+    â”‚   â”œâ”€â”€ SciLogo.tsx        # High-resolution vector brand mark with atom motif
+    â”‚   â””â”€â”€ BohrAtom.tsx       # Dynamic SVG Bohr orbital electron model
+    â”œâ”€â”€ engines/
+    â”‚   â”œâ”€â”€ calculator.ts      # Math.js wrapper, deg/rad scope & expression handler
+    â”‚   â”œâ”€â”€ chemistry.ts       # 118 elements data, formula parser & equation balancer
+    â”‚   â”œâ”€â”€ mathematics.ts     # Linear/quadratic/system solvers, matrices & stats
+    â”‚   â”œâ”€â”€ physics.ts         # Kinematics, ballistic trajectories, forces & energy
+    â”‚   â””â”€â”€ units.ts           # 10 dimensional conversion factors & CODATA constants
+    â””â”€â”€ pages/
+        â”œâ”€â”€ Dashboard.tsx      # Welcome hero, module cards & quick constant pills
+        â”œâ”€â”€ CalculatorPage.tsx # Scientific calculator with keypad & history
+        â”œâ”€â”€ PhysicsPage.tsx    # Kinematics track, projectile arc, FBD & energy tabs
+        â”œâ”€â”€ ChemistryPage.tsx  # Periodic table, Bohr atom, molar mass & balancer
+        â”œâ”€â”€ MathematicsPage.tsx# Algebra solvers, matrix operations & statistics
+        â”œâ”€â”€ GraphingPage.tsx   # 2D Canvas parametric graphing studio
+        â”œâ”€â”€ UnitsPage.tsx      # Multi-dimensional unit converter
+        â””â”€â”€ ConstantsPage.tsx  # Filterable CODATA constants table with copy button
 ```
 
 ---
 
-## 🛠️ Technology Stack & Dependencies
+## ðŸ› ï¸ Technology Stack & Dependencies
 
 | Category | Technology | Version | Purpose |
 | :--- | :--- | :--- | :--- |
@@ -296,7 +296,7 @@ d:/SCI sim/
 
 ---
 
-## 🚀 Getting Started & Local Development
+## ðŸš€ Getting Started & Local Development
 
 ### Prerequisites
 - [Node.js](https://nodejs.org/) (Version **18.0.0** or higher recommended)
@@ -338,33 +338,33 @@ d:/SCI sim/
 
 ---
 
-## 📽️ PowerPoint (PPT) Presentation Guide
+## ðŸ“½ï¸ PowerPoint (PPT) Presentation Guide
 
 If you are preparing a slide presentation for an academic project review, thesis defense, or software showcase, use this recommended **10-Slide Presentation Outline**:
 
 ```
-┌────────────────────────────────────────────────────────────────────────┐
-│                        SUGGESTED SLIDE DECK                            │
-├───────┬───────────────────────────────┬────────────────────────────────┤
-│ Slide │ Slide Title                   │ Recommended Content / Focus    │
-├───────┼───────────────────────────────┼────────────────────────────────┤
-│ 1     │ Title & Introduction          │ Project Name, Logo, Tagline    │
-│ 2     │ Problem Statement & Vision    │ Fragmentation in STEM Tools    │
-│ 3     │ System Architecture & Tech    │ React 19, TypeScript, Engines  │
-│ 4     │ Physics Lab: Mechanics        │ Kinematics & Projectile Motion │
-│ 5     │ Physics Lab: Forces & Energy  │ Newton's Laws & FBD Vectors    │
-│ 6     │ Chemistry: Periodic Table     │ 118 Elements & Bohr Model      │
-│ 7     │ Chemistry: Stoichiometry      │ Formula Parser & Balancer      │
-│ 8     │ Mathematics & Matrices        │ Algebra Solvers, Stats & Math  │
-│ 9     │ Graphing Studio & Tools       │ Real-time Canvas & Converters  │
-│ 10    │ Conclusion & Future Roadmap   │ Impact, 3D WebGL, Key Takeaways│
-└───────┴───────────────────────────────┴────────────────────────────────┘
+â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+â”‚                        SUGGESTED SLIDE DECK                            â”‚
+â”œâ”€â”€â”€â”€â”€â”€â”€â”¬â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¬â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¤
+â”‚ Slide â”‚ Slide Title                   â”‚ Recommended Content / Focus    â”‚
+â”œâ”€â”€â”€â”€â”€â”€â”€â”¼â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¼â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¤
+â”‚ 1     â”‚ Title & Introduction          â”‚ Project Name, Logo, Tagline    â”‚
+â”‚ 2     â”‚ Problem Statement & Vision    â”‚ Fragmentation in STEM Tools    â”‚
+â”‚ 3     â”‚ System Architecture & Tech    â”‚ React 19, TypeScript, Engines  â”‚
+â”‚ 4     â”‚ Physics Lab: Mechanics        â”‚ Kinematics & Projectile Motion â”‚
+â”‚ 5     â”‚ Physics Lab: Forces & Energy  â”‚ Newton's Laws & FBD Vectors    â”‚
+â”‚ 6     â”‚ Chemistry: Periodic Table     â”‚ 118 Elements & Bohr Model      â”‚
+â”‚ 7     â”‚ Chemistry: Stoichiometry      â”‚ Formula Parser & Balancer      â”‚
+â”‚ 8     â”‚ Mathematics & Matrices        â”‚ Algebra Solvers, Stats & Math  â”‚
+â”‚ 9     â”‚ Graphing Studio & Tools       â”‚ Real-time Canvas & Converters  â”‚
+â”‚ 10    â”‚ Conclusion & Future Roadmap   â”‚ Impact, 3D WebGL, Key Takeawaysâ”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
 ```
 
 ### Detailed Slide-by-Slide Notes:
 
 - **Slide 1: Title & Overview**
-  - **Title**: SCI-LAB — Interactive Scientific Workstation & Simulation Engine
+  - **Title**: SCI-LAB â€” Interactive Scientific Workstation & Simulation Engine
   - **Subtitle**: Calculate. Simulate. Understand.
   - **Key Visual**: The SCI-LAB Atom Logo and Hero Dashboard screenshot.
   - **Talking Point**: SCI-LAB unifies multi-disciplinary STEM tools (Physics, Chemistry, Math) into a zero-installation, responsive web workstation.
@@ -378,19 +378,19 @@ If you are preparing a slide presentation for an academic project review, thesis
   - Clean separation: Presentation Layer (React 19 + Vanilla CSS) $\rightarrow$ Domain Engines (Physics, Chemistry, Math, Units) $\rightarrow$ Render Engines (HTML5 Canvas & SVG).
   - Strict TypeScript design guarantees stability and numerical reliability.
 
-- **Slide 4: Physics Laboratory — Kinematics & Trajectories**
+- **Slide 4: Physics Laboratory â€” Kinematics & Trajectories**
   - Demonstrate the animated 1D motion cart with real-time velocity curves.
   - Showcase the 2D projectile simulator: show how changing launch angle $\theta$ from $30^\circ$ to $45^\circ$ maximizes range $R$.
 
-- **Slide 5: Physics Laboratory — Forces & Energy**
+- **Slide 5: Physics Laboratory â€” Forces & Energy**
   - Explain the Free-Body Diagram (FBD): how applied force balances or exceeds kinetic friction ($f_k = \mu N$).
   - Show the mechanical energy conservation breakdown ($KE + PE$).
 
-- **Slide 6: Chemistry Laboratory — Periodic Table & Bohr Model**
+- **Slide 6: Chemistry Laboratory â€” Periodic Table & Bohr Model**
   - Highlight the 18-column IUPAC interactive grid with 118 elements.
   - **Highlight Moment**: Select an element (e.g. Iron $Fe$ or Selenium $Se$) to show the dynamic Bohr model calculating and drawing orbital shells ($K, L, M, N...$) from the electronic configuration.
 
-- **Slide 7: Chemistry Laboratory — Stoichiometry & Reaction Balancer**
+- **Slide 7: Chemistry Laboratory â€” Stoichiometry & Reaction Balancer**
   - Demonstrate formula parsing: input complex formulas like $\text{Ca(OH)}_2$ or $\text{(NH}_4\text{)}_2\text{SO}_4$ for instantaneous molar mass breakdown.
   - Demonstrate the nullspace reaction balancer: balancing $\text{Fe} + \text{O}_2 \rightarrow \text{Fe}_2\text{O}_3$.
 
@@ -408,7 +408,7 @@ If you are preparing a slide presentation for an academic project review, thesis
 
 ---
 
-## 🔮 Future Enhancements & Roadmap
+## ðŸ”® Future Enhancements & Roadmap
 
 - [ ] **3D Physics Laboratory**: Integration of Three.js / WebGL for 3D rigid-body collision and gravitational orbits.
 - [ ] **Calculus Studio**: Numerical differentiation, Riemann sums, and symbolic integration.
@@ -418,14 +418,15 @@ If you are preparing a slide presentation for an academic project review, thesis
 
 ---
 
-## 📄 License
+## ðŸ“„ License
 
-This project is licensed under the **MIT License** — you are free to modify, distribute, and integrate this software in academic, personal, or commercial projects.
+This project is licensed under the **MIT License** â€” you are free to modify, distribute, and integrate this software in academic, personal, or commercial projects.
 
 ---
 
-## 👨‍💻 Author & Acknowledgments
+## ðŸ‘¨â€ðŸ’» Author & Acknowledgments
 
-- **Developed with ❤️ for Science & Education**
+- **Developed with â¤ï¸ for Science & Education**
 - **Powered by**: React 19, TypeScript, Vite, Math.js, and Lucide Icons.
 - **Reference Standards**: IUPAC Periodic Table of Elements, NIST & CODATA Internationally Recommended Physical Constants.
+
