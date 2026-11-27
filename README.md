@@ -430,3 +430,4 @@ This project is licensed under the **MIT License** â€” you are free to modi
 - **Powered by**: React 19, TypeScript, Vite, Math.js, and Lucide Icons.
 - **Reference Standards**: IUPAC Periodic Table of Elements, NIST & CODATA Internationally Recommended Physical Constants.
 
+
